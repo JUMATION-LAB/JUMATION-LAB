@@ -1,43 +1,113 @@
-## Hi there 👋
-
 <!--
-**JUMATION-LAB/JUMATION-LAB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  JUMATION-LAB | GitHub Profile README
+  Theme: Dark / Navy / Cyan
 -->
-# Hi, I'm JUMATION 👋
 
-### Software Engineering Student | Developer | AI/ML Enthusiast
+<div align="center">
 
-I'm passionate about building practical software solutions, exploring artificial intelligence, and continuously improving my engineering skills.
+# JUMATION
 
-- 🎓 Software Engineering Student
-- 💻 Building web and mobile applications
-- 🤖 Exploring AI, Machine Learning & AI Agents
-- 🌱 Currently learning React Native, TypeScript and Python
-- 🚀 Building projects that solve real-world problems
+### Software Engineer | Exploring AI, Systems & Technology
 
-### Tech Stack
+*Building software. Solving problems. Exploring what's possible.*
 
-- **Languages:** Java, JavaScript, TypeScript, Python
-- **Frontend:** React, React Native, HTML, CSS, Tailwind CSS
-- **Backend:** Node.js, Express
-- **Database:** PostgreSQL, Supabase
-- **Tools:** Git, GitHub, VS Code
+[![GitHub](https://img.shields.io/badge/GitHub-JUMATION--LAB-0d1117?style=for-the-badge&logo=github)](https://github.com/JUMATION-LAB)
 
-### GitHub Stats
+</div>
 
-<!-- Add your GitHub statistics here -->
+---
 
-### Connect With Me
+## `01` — About Me
 
-- GitHub: [@JUMATION-LAB](https://github.com/JUMATION-LAB)
+I'm a Software Engineering student passionate about building practical software solutions and understanding the systems behind modern technology.
+
+My interests span software development, backend engineering, system architecture, artificial intelligence, and machine learning.
+
+- 🔭 Building real-world software products.
+- 🤖 Exploring Artificial Intelligence, Machine Learning & AI Agents.
+- ⚙️ Interested in backend systems, APIs and software architecture.
+- 📱 Exploring cross-platform mobile development.
+- 🌱 Continuously learning, experimenting and building.
+
+---
+
+## `02` — Technologies & Tools
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=1572B6)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3ECF8E)
+
+**Developer Tools**
+
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
+
+---
+
+## `03` — Selected Projects
+
+| Project | Description |
+|:--|:--|
+| **Attendance Hub** | School attendance management SaaS |
+| **StudentSphere** | Student management application |
+| **PlayAll** | Local music and video player |
+| **Campus Service Finder** | Connecting students with campus services |
+
+---
+
+## `04` — GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JUMATION-LAB&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JUMATION-LAB&layout=compact&theme=github_dark&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=JUMATION-LAB&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## `05` — Current Focus
+
+```text
+> Software Engineering
+> Artificial Intelligence & Machine Learning
+> AI Agents & Automation
+> Backend Engineering
+> Mobile Application Development
+> System Architecture
+```
+
+---
+
+<div align="center">
+
+### THINK. BUILD. ITERATE.
+
+*Engineering solutions, one commit at a time.*
+
+[![Profile](https://komarev.com/ghpvc/?username=JUMATION-LAB&color=0e75b6&style=flat-square&label=PROFILE+VIEWS)](https://github.com/JUMATION-LAB)
+
+</div>
