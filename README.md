@@ -87,7 +87,11 @@ My interests span software development, backend engineering, system architecture
 
 </div>
 
+  [![Pranesh's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=JUMATION-LAB&show_icons=true&theme=tokyonight)](https://github.com/pranesh-2005/github-readme-stats-fast)
+  
+
 ---
+
 
 ## `05` — Current Focus
 
