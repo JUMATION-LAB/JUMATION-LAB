@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# JUMATION
+# JUMATION-LAB
 
 ### Software Engineer | Exploring AI, Systems & Technology
 
@@ -19,7 +19,7 @@
 
 ## `01` — About Me
 
-I'm a Software Engineering student passionate about building practical software solutions and understanding the systems behind modern technology.
+I'm a Software Engineering student at Makerere University passionate about building practical software solutions and understanding the systems behind modern technology. Exploring and building AI powered systems, AI agents and strong enthusiasm in Machine Learning.
 
 My interests span software development, backend engineering, system architecture, artificial intelligence, and machine learning.
 
@@ -64,7 +64,16 @@ My interests span software development, backend engineering, system architecture
 
 ---
 
-## `03` — Selected Projects
+## `03` - Progress
+<div align="center">
+
+  [![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs?username=JUMATION-LAB&hide_progress=true)](https://github.com/Pranesh-2005/github-readme-stats-fast)
+  
+  </div>
+  
+---
+
+## `04` — Selected Projects
 
 | Project | Description |
 |:--|:--|
@@ -75,7 +84,7 @@ My interests span software development, backend engineering, system architecture
 
 ---
 
-## `04` — GitHub Analytics
+## `05` — GitHub Analytics
 
 <div align="center">
 
@@ -93,7 +102,7 @@ My interests span software development, backend engineering, system architecture
 ---
 
 
-## `05` — Current Focus
+## `06` — Current Focus
 
 ```text
 > Software Engineering
